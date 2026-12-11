@@ -173,8 +173,23 @@ h1, h2, h3, h4, h5, h6 {
     padding: 0.5rem 1.5rem;
     border-radius: 50px;
     font-weight: 600;
-    margin-bottom: 2rem;
+    margin-bottom: 0.75rem;
     animation: pulse 2s infinite;
+}
+
+.viewing-note {
+    font-size: 1rem;
+    font-weight: 500;
+    opacity: 0.95;
+    margin-bottom: 2rem;
+}
+
+.viewing-note i {
+    margin-right: 0.4rem;
+}
+
+.viewing-note .nowrap {
+    white-space: nowrap;
 }
 
 @keyframes pulse {
